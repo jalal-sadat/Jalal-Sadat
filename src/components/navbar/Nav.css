@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+.navbar-component {
+    font-family: 'Great Vibes', cursive;
+    position: fixed;
+    z-index: 100;
+    left: 0;
+    right: 0;
+    padding: clamp(0.8rem, 2.5vw, 1rem);
+    background-color: transparent;
+    backdrop-filter: blur(10px);
+    border-bottom: solid 1px #fff;
+    box-shadow: 0px 0px 10px #fff;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.navbar-component h1{
+    font-size: clamp(1.5rem, 4vw, 2rem);
+}
+
+.hambuger-icon{
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 101;
+}
+
+.hambuger-icon .line{
+    width: 30px;
+    height: 4px;
+    margin: 2px 0;
+    background-color: #fff;
+}
+
+.nav-menu {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 75%;
+    max-width: 420px;
+    height: 100vh;
+    background: rgb(0, 0, 0);
+    backdrop-filter: blur(20px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    list-style: none; 
+    margin: 0;
+    padding: 0;
+    transition: 0.4s ease-in-out;
+    z-index: 99; 
+}
+
+
+.active{
+    display: none;
+}
+
+.nav-menu li {
+    margin: 25px 0;
+    border-bottom: 1px solid #fff;
+    cursor: pointer;
+
+}
+
+.nav-menu li:hover{
+    background-color: #80808062;
+}
+
+.nav-menu  a{
+    color: #fff;
+    text-decoration: none;
+    font-size: clamp(1.5rem, 5vw, 2rem);
+    font-family:  'Poppins', sans-serif;
+    display: block;
+    transition: 0.3s; 
+    padding: 0 1rem;
+    
+}
+
+
+.line1{
+    transform: rotate(45deg) translate(5px, 5px);
+}
+   
+ .line2{
+    opacity: 0;
+}
+
+ .line3 {
+    transform: rotate(-45deg) translate(7px, -6px);
+}
+
+
+@media (min-width: 768px){
+
+    .navbar-component{
+        padding: 1rem 2rem;
+    }
+    .hambuger-icon{
+        display: none;
+    }
+
+    .nav-menu{
+        position: static;
+        right: auto;
+        width: auto;
+        height: auto;
+        background: transparent;
+        backdrop-filter: none;
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        list-style: none; 
+        margin: 0;
+        padding: 0;
+        z-index: 99;   
+    }
+
+        .nav-menu li {
+            margin: 0 15px; 
+            border-bottom: none; 
+        }
+
+        .nav-menu a {
+            font-size: 1rem;  
+            padding: 0; 
+        }
+
+        .nav-menu li:hover{
+            padding: 0;
+            background: none;
+        }
+        
+        
+}
+
+
+
