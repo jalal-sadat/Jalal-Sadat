@@ -50,3 +50,12 @@ I enjoy writing clean, maintainable code, solving problems, and contributing to 
 
 ![Jalal's GitHub Stats](https://github-readme-stats.vercel.app/api?username=jalal-sadat&show_icons=true&theme=github_dark&hide_border=true)
 
+### Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jalal-sadat&layout=compact&theme=github_dark&hide_border=true&langs_count=6)
+
+
+### Featured Projects
+
+- **[Afghan Carpet](https://afghan-carpet.vercel.app)** — A modern wholesale Afghan carpet website built with React, Vite, Tailwind CSS, and Zustand. [Live Demo](https://afghan-carpet.vercel.app)
+- **[Baipix](https://github.com/jalal-sadat/baipix)** — Contributing to an open-source visual design application.
