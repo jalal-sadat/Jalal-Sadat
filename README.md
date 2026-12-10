@@ -45,3 +45,8 @@ I enjoy writing clean, maintainable code, solving problems, and contributing to 
 ### Connect With Me
 
 - GitHub: [@jalal-sadat](https://github.com/jalal-sadat)
+
+### GitHub Statistics
+
+![Jalal's GitHub Stats](https://github-readme-stats.vercel.app/api?username=jalal-sadat&show_icons=true&theme=github_dark&hide_border=true)
+
