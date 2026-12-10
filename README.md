@@ -1,16 +1,47 @@
-# React + Vite
+# Hi, I'm Jalal Sadat 👋
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+### Frontend Developer | React & JavaScript | Exploring Backend Development
 
-Currently, two official plugins are available:
+I'm a Frontend Developer passionate about building modern, responsive, and user-friendly web applications.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+I enjoy writing clean, maintainable code, solving problems, and contributing to open-source projects. I'm currently expanding my skills toward backend development with PHP and Laravel.
 
-## React Compiler
+### About Me
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- &#x20;Focused on Frontend Development with React.
+- &#x20;Currently learning Backend Development with PHP and Laravel.
+- &#x20;Contributing to open-source projects.
+- &#x20;Interested in problem-solving and software engineering.
+- &#x20;Based in Kabul, Afghanistan.
 
-## Expanding the ESLint configuration
+### Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+**Frontend**
+
+- HTML5, CSS3, JavaScript
+- React
+- Tailwind CSS
+- Zustand
+- React Router
+
+**Backend & Tools**
+
+- PHP (Learning Laravel)
+- REST APIs
+- Git & GitHub
+- Vite
+
+**Programming & Problem Solving**
+
+- C++
+- Data Structures & Algorithms
+
+### Competitive Programming & Achievements
+
+- &#x20;Solved **3,757 problems** on [CodeChef](https://www.codechef.com/users/jalal6).
+- &#x20;CodeChef Rating: **1356**.
+- &#x20;Achieved **8th place** in ICPC 2024–2025.
+
+### Connect With Me
+
+- GitHub: [@jalal-sadat](https://github.com/jalal-sadat)
